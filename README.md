@@ -1,16 +1,23 @@
-## Hi there 👋
+# Reem Fares
 
-<!--
-**reemfares-coe/reemfares-coe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Student at KFUPM
 
-Here are some ideas to get you started:
+## Academic Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Description | Technologies |
+|---------|-------------|--------------|
+| Single-Cycle Processor | Design of a 16-bit MIPS-like processor | Logisim Evolution |
+| FPGA-Based CORDIC Accelerator | Hardware implementation of a fixed-point CORDIC algorithm | Verilog, Vivado, AXI4-Lite |
+| Smartphone Price Classification | Comparison of machine learning classification models | Python, Scikit-learn |
+| Clinic Management System | Patient and appointment management using custom data structures | Java |
+| Digital Line Encoding Simulator | Visualization and analysis of six line encoding techniques | MATLAB |
+
+## Technical Skills
+
+- **Programming:** Java, Python, MATLAB, MIPS Assembly
+- **Hardware:** Verilog, FPGA, Digital Logic Design
+- **Tools:** Vivado, Logisim Evolution, GitHub
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/reemfares-coe)
